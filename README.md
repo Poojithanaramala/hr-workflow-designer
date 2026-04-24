@@ -9,7 +9,7 @@ A visual drag-and-drop HR workflow builder built with React and React Flow. HR a
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/hr-workflow-designer.git
+git clone https://github.com/pojitha-naramala/hr-workflow-designer.git
 cd hr-workflow-designer
 
 # 2. Install dependencies
@@ -115,6 +115,11 @@ Built as local async functions simulating real API calls:
 - ✅ Pre-built sample onboarding workflow on load
 
 ---
+---
+## Video
+
+
+---
 
 ## 🎨 Design Decisions
 
@@ -166,4 +171,4 @@ Built as local async functions simulating real API calls:
 
 ---
 
-Built with ❤️ for Tredence Studio — AI Agents Engineering Team
+Built with ❤️ for Tredence Studio 
